@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>if(!window.location.pathname.endsWith('/') && !window.location.pathname.endsWith('.html')) { window.location.replace(window.location.pathname + '/'); }</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Last Signal | Future Museum of the Digital Age</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Museum Entry -->
+        <header id="museum-header">
+            <div class="logo">THE METROPOLITAN MUSEUM OF THE LATE ANTHROPOCENE</div>
+            <nav>
+                <span>Gallery 404: Early Digital Artifacts</span>
+            </nav>
+        </header>
+
+        <!-- Main Gallery -->
+        <main id="gallery">
+            <section class="artifact-showcase">
+                <div class="artifact-display" id="main-artifact">
+                    <div class="spotlight"></div>
+                    <div class="pedestal">
+                        <div class="artifact-obj" id="artifact-visual">
+                            <!-- Visuals will be generated via JS/CSS -->
+                        </div>
+                    </div>
+                    <div class="placard">
+                        <h2 id="artifact-title">Ritual Connection Device</h2>
+                        <div class="origin">Circa 2010 CE | Early Silicon Era</div>
+                        <p id="artifact-desc">Believed to be a sacred tether used in angular alignment rituals. Often required precisely three attempts to interface with the divine hub. Its religious significance is widely debated among scholars.</p>
+                        <div class="scholarly-note">"The physical resistance encountered during insertion was likely a test of faith." — Dr. Aris-T-7, 4032 CE</div>
+                    </div>
+                </div>
+                <div class="gallery-nav">
+                    <button id="prev-item">&larr;</button>
+                    <span id="current-index">01 / 05</span>
+                    <button id="next-item">&rarr;</button>
+                </div>
+            </section>
+
+            <!-- Signal Degradation -->
+            <section id="signal-lab">
+                <div class="container">
+                    <h3>Laboratory: Signal Decay</h3>
+                    <p>Observe the fragility of the ancient light-pulse data streams.</p>
+                    <div class="signal-visualizer">
+                        <canvas id="signal-canvas"></canvas>
+                        <div class="visual-controls">
+                            <button id="power-toggle">CUT POWER</button>
+                            <div class="status">SIGNAL STRENGTH: <span id="signal-strength">100%</span></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Data Archaeology -->
+            <section id="archaeology">
+                <div class="container">
+                    <h3>Data Archaeology</h3>
+                    <div class="disk-grid">
+                        <div class="disk-card" data-format="floppy">
+                            <div class="disk-icon floppy"></div>
+                            <h4>Magnetic Disk</h4>
+                            <button class="play-data">Retrieve Data</button>
+                        </div>
+                        <div class="disk-card" data-format="cd">
+                            <div class="disk-icon cd"></div>
+                            <h4>Optical Plate</h4>
+                            <button class="play-data">Retrieve Data</button>
+                        </div>
+                    </div>
+                    <div id="data-terminal">
+                        <div class="terminal-header">RETRIEVAL LOG</div>
+                        <div class="terminal-content" id="log-output">
+                            > Awaiting media input...
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer id="museum-footer">
+            <p>&copy; 4032 The Last Signal. All interpretations are based on current archaeological understanding.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

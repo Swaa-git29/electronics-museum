@@ -1,0 +1,280 @@
+:root {
+    --museum-white: #FAFAFA;
+    --display-grey: #D3D3D3;
+    --artifact-amber: #D4AF37;
+    --scholarly-black: #1C1C1C;
+    --hologram-blue: #00BFFF;
+    --error-red: #FF0000;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--museum-white);
+    color: var(--scholarly-black);
+    font-family: 'Outfit', sans-serif;
+    overflow-x: hidden;
+}
+
+#museum-header {
+    padding: 2rem;
+    border-bottom: 1px solid var(--display-grey);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+/* Artifact Showcase */
+.artifact-showcase {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #fff;
+    padding: 2rem;
+}
+
+.artifact-display {
+    display: flex;
+    gap: 4rem;
+    align-items: center;
+    max-width: 1200px;
+    width: 100%;
+}
+
+.pedestal {
+    flex: 1;
+    height: 500px;
+    background: #f5f5f5;
+    border-radius: 10px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.05);
+    overflow: hidden;
+}
+
+.spotlight {
+    position: absolute;
+    top: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 300px;
+    height: 500px;
+    background: radial-gradient(circle at top, rgba(212, 175, 55, 0.2) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.artifact-obj {
+    width: 200px;
+    height: 200px;
+    background: var(--scholarly-black);
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 0.8rem;
+    text-align: center;
+    padding: 1rem;
+}
+
+.placard {
+    flex: 1;
+}
+
+.placard h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.origin {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--artifact-amber);
+    margin-bottom: 2rem;
+    font-weight: 700;
+}
+
+.placard p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    opacity: 0.8;
+}
+
+.scholarly-note {
+    font-style: italic;
+    font-size: 0.9rem;
+    border-left: 3px solid var(--artifact-amber);
+    padding-left: 1rem;
+    opacity: 0.6;
+}
+
+.gallery-nav {
+    margin-top: 4rem;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.gallery-nav button {
+    background: none;
+    border: 1px solid var(--display-grey);
+    padding: 1rem 1.5rem;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: all 0.3s;
+}
+
+.gallery-nav button:hover {
+    background: var(--scholarly-black);
+    color: white;
+}
+
+/* Signal Lab */
+#signal-lab {
+    padding: 10vh 2rem;
+    background: var(--scholarly-black);
+    color: white;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+#signal-lab h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.signal-visualizer {
+    background: #000;
+    border: 1px solid #333;
+    height: 400px;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+#signal-canvas {
+    width: 100%;
+    height: 100%;
+}
+
+.visual-controls {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#power-toggle {
+    background: var(--error-red);
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+/* Data Archaeology */
+#archaeology {
+    padding: 10vh 2rem;
+}
+
+.disk-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin: 4rem 0;
+}
+
+.disk-card {
+    background: white;
+    border: 1px solid var(--display-grey);
+    padding: 3rem;
+    border-radius: 20px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.disk-card:hover {
+    transform: translateY(-10px);
+}
+
+.disk-icon {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 2rem;
+    background: var(--display-grey);
+    border-radius: 10px;
+}
+
+.disk-icon.floppy { border-radius: 5px; background: #333; position: relative; }
+.disk-icon.floppy::after { content: ''; position: absolute; top: 10px; left: 10px; width: 40px; height: 30px; background: #666; }
+
+.disk-icon.cd { border-radius: 50%; background: radial-gradient(circle, #fff 0%, #ddd 100%); border: 1px solid #ccc; }
+
+.play-data {
+    margin-top: 1.5rem;
+    padding: 0.6rem 1.2rem;
+    background: var(--scholarly-black);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#data-terminal {
+    background: #111;
+    color: #0f0;
+    font-family: monospace;
+    padding: 1.5rem;
+    border-radius: 10px;
+    height: 200px;
+    overflow-y: auto;
+}
+
+.terminal-header {
+    font-size: 0.7rem;
+    opacity: 0.5;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #040;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .artifact-display { flex-direction: column; gap: 2rem; }
+    .pedestal { height: 300px; width: 100%; }
+    .placard h2 { font-size: 2rem; }
+    .disk-grid { grid-template-columns: 1fr; }
+}
